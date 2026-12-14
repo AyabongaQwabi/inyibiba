@@ -1,0 +1,11 @@
+# Inyibiba Yenkolo
+
+> A South African rural cultural initiative for Bantu peoples, grounded in ancestral faith, living heritage and community development, based in the Eastern Cape.
+
+## Pages
+- [About us](https://inyibiba.qwabi.co.za/about): Inyibiba is a rural cultural initiative grounded in ancestral faith, living heritage and community development. Read our vision and goals.
+- [What we do](https://inyibiba.qwabi.co.za/what-we-do): Cultural heritage and faith, youth and social cohesion, and rural livelihoods: the programmes Inyibiba Yenkolo runs.
+- [Knowledge hub](https://inyibiba.qwabi.co.za/knowledge-hub): Teaching and preserving traditional knowledge: featured resources, elder interviews, clan histories, proverbs and stories.
+- [Membership](https://inyibiba.qwabi.co.za/membership): Join Inyibiba Yenkolo: ceremonies, learning, leadership and a community that values your heritage.
+- [Contact](https://inyibiba.qwabi.co.za/contact): Get in touch with Inyibiba Yenkolo in the Eastern Cape by message, email, phone or WhatsApp.
+- [Donate](https://inyibiba.qwabi.co.za/donate): Support Inyibiba Yenkolo with a one-time or monthly gift, or sponsor a community programme.
